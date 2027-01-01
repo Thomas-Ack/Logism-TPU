@@ -1,4 +1,4 @@
-# Logism-TPU
+# Logism-TPU-Accelerator
 
 **A 4 × 4 TPU-inspired matrix-multiplication accelerator built and simulated in Logisim Evolution.**
 
