@@ -9,7 +9,7 @@ Matrix multiplication is a core operation in neural networks: inference uses it 
 
 ![Full TPU_MAIN circuit in Logisim Evolution](docs/images/TPU-Subcircuit.webp)
 
-*Full `TPU_MAIN` layout. Red output probes indicate an invalid read in the captured simulation state; they are not completed results.* [View the full Logisim window](docs/images/Logism-TPU.webp).
+*Full `TPU_MAIN` layout. Red output probes indicate an invalid read in the captured simulation state; the errors stem from undefined states when opening the circuit file, and are cleared after a reset or run of the simulation.* [View the full Logisim window](docs/images/Logism-TPU.webp).
 
 ## At a glance
 
